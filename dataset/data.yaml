@@ -1,0 +1,9 @@
+path: dataset
+
+train: images/train
+val: images/train
+
+names:
+  0: person
+  1: helmet
+  2: jacket
